@@ -34,7 +34,7 @@ DRIVER_CANDIDATES = [
     "qwen-flash",          # DashScope API — cloud, not local
     "deepseek-chat",
     "groq-4-fast",
-    "gemini-2.5-flash",
+    "gemini-3.5-flash-lite",
 ]
 
 _PROVIDER_URLS = {
@@ -51,7 +51,7 @@ _PROVIDER_MODELS = {
     "dashscope": "qwen-flash",
     "deepseek": "deepseek-chat",
     "groq": "llama-3.3-70b-versatile",
-    "gemini": "gemini-2.5-flash",
+    "gemini": "gemini-3.5-flash-lite",
     "openrouter": "auto",
 }
 
