@@ -1,3 +1,4 @@
+# Seat: pax
 """core — the standards engine (taste-1 control: A1 atomic micro-layers,
 H1 direct extraction, B1 cosine retrieval).
 

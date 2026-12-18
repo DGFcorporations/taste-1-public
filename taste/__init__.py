@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-1 — control variant of the TASTE cohort.
 
 Permutation: A1 atomic schema · B1 cosine retrieval · C1 MiniLM ·

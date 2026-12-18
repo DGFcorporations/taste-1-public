@@ -1,3 +1,4 @@
+# Seat: pax
 """triage — manages amendment proposals and review queue resolution (P4/P5).
 
 All proposed amendments land in the review queue as provisional.

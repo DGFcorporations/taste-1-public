@@ -1,3 +1,4 @@
+# Seat: pax
 """harvest — extracts provisional layers and conventions from task executions (P4/P5).
 
 Learned patterns land strictly in provisional state in the inferred queue

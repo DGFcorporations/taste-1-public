@@ -1,3 +1,4 @@
+# Seat: pax
 """Storage — G1 permutation: SQLite WAL, embeddings as packed f32 BLOBs.
 
 At corpus scale (hundreds–thousands of standards), cosine over loaded

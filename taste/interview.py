@@ -1,3 +1,4 @@
+# Seat: pax
 """interview — E1 permutation: adaptive 3-question interview.
 
 The questions target what taste CANNOT resolve — never re-ask what the

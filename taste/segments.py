@@ -1,3 +1,4 @@
+# Seat: pax
 """segments — J1 permutation: fixed declarative segmentation by task type.
 
 Rigid mechanics: every task decomposes the same way per type. Each segment

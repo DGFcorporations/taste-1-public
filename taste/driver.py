@@ -1,3 +1,4 @@
+# Seat: pax
 """driver — flash-tier cloud model dispatch for taste candidate generation (P4).
 
 The model is just the driver — taste supplies the output. Config below is

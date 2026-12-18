@@ -1,3 +1,4 @@
+# Seat: pax
 """Embedding — C1 permutation: all-MiniLM-L6-v2 via fastembed (ONNX, local).
 
 Falls back to a deterministic hashing embedder when the model can't load

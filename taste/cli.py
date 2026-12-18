@@ -1,3 +1,4 @@
+# Seat: pax
 """taste CLI — operator surface for taste-1.
 
     taste ingest <file.md>                — extract candidate layers

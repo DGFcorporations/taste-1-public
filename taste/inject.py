@@ -1,3 +1,4 @@
+# Seat: pax
 """inject — I1 permutation: packet compiler → directive blocks.
 
 The packet IS the product: predetermined structure, directives, exemplars —
